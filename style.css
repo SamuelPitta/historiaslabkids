@@ -1,0 +1,204 @@
+body {
+  font-family: "Ribeye Marrow", serif;
+ background: rgba(13, 196, 95, 0.5);
+
+}
+
+#nav1 ul{
+    list-style: none;
+    text-transform: uppercase;
+}
+#nav1 li{
+    display: inline-block;
+    background-color: rgba(16, 194, 179, 0.6);
+    display: absolute;
+    top: 0px;
+    left: 100px;
+    padding: 10px 20px;
+    margin: 10px;
+   
+}
+ #nav1 li:hover{ background-color: rgba(7, 124, 114, 0.8); }
+ #nav1 li a :hover{
+color: #25555b;
+text-decoration: none;
+ }
+
+h1{ 
+    font-size: 100px;
+text-align: center;
+margin-top: -20px;
+}
+h2{
+    font-size: 50px;
+text-align: center;
+margin-top: -20px;
+}
+h3{
+    font-size: 30px;
+text-align: center;
+}
+.video{
+             
+     width: 90%;
+    height: auto;
+     display: flex;
+     margin-left: 200px;
+     box-shadow: 3px 4px 10px blueviolet;
+    margin-left: 115px;
+    
+}
+
+.section{
+    background: rgba(25, 12, 211, 0.);
+}
+p{ 
+    font-size: 20px;
+}
+
+.article{
+    background: rgba(209, 11, 216, 0.1);
+}
+#body{
+    width: 90%;
+    text-align: center;
+     display: flex;
+     flex-direction: column; 
+      justify-content: center;
+      margin-top: 50px;
+
+        
+      
+     
+}
+#body2{
+    width: 80%;
+     text-align: center;
+     display: flex;
+     flex-direction: column; 
+      justify-content: center; 
+      margin-left: 120px;
+}
+
+.img{
+    width: 30%;
+    gap: 20px;
+}
+#videoArvore{
+ display: flex;
+ margin-left: 315px;
+ margin-top:-170px;
+ Width: 30%;
+ height: auto;
+ }
+
+ #botaoSom{
+    width: 100px;
+    color: rgba(13, 196, 95, 1)
+ }   
+ #p{
+    display: flex;
+    text-align: center;
+    margin-left: 280px;
+ }
+
+
+
+@media  screen and (max-width: 768px){
+
+#nav1 li{
+    width: 30%;
+    display: flex;
+   left: 10px;
+   font-size: 14px;
+    flex-direction: column !important;
+ align-items: center !important; 
+  justify-content: center;
+   
+}
+#body {
+    width: 100%;
+    display: flex;
+   text-align: center !important;
+        width: 100% !important; 
+        display: block !important;
+         justify-content: center;
+    }
+    h1{ width: 100%;
+        display: flex;
+    font-size: 40px;
+text-align: center;
+margin-top: -20px; 
+ flex-direction: column !important;
+  justify-content: center;
+  margin-left: 110px;
+}
+h2{ 
+    width: 100%;
+    display: flex;
+    font-size: 20px;
+text-align: center;
+margin-top: 20px;
+ flex-direction: column !important;
+  justify-content: center;
+  margin-left: 95px;
+}
+
+
+#body2 {
+    width: 100%;
+     text-align: center;
+     display: flex;
+     flex-direction: column; 
+      justify-content: center; 
+     background-color: transparent;
+      justify-content: center;
+}
+
+.article{
+    width: 100%;
+     text-align: center;
+     display: flex;
+     flex-direction: column; 
+      justify-content: center; 
+      background-color: transparent;
+       justify-content: center;
+}
+
+#minhaImagem{ 
+       display: flex;
+       margin-left: -120px;
+       width: 15px; 
+       height: auto;
+ 
+
+}
+
+
+#videoArvore{
+    display: flex;
+   flex-direction: row !important;
+  flex-wrap: wrap !important;    
+  gap: 20px;
+width: 30px;
+height: auto;
+ }
+ #botaoSom{
+   display: flex;
+       margin-left: -120px;
+   
+ }   
+  #p{
+    display: flex;
+
+    margin-left: 150px;
+    font-size: 10px;
+     gap: 10px; 
+     justify-content: center;
+     overflow-x: auto; 
+      font-size: 14px;
+  margin: 0;
+  white-space: nowrap; /* Não deixa quebrar linha de jeito nenhum */
+  flex-shrink: 0; 
+  }
+}
